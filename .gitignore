@@ -73,3 +73,10 @@ Plugins/**/Intermediate/*
 
 # Cache files for the editor to use
 DerivedDataCache/*
+# パッケージ化の出力
+ND1_LE4B_*/
+Saved/
+Intermediate/
+Binaries/
+DerivedDataCache/
+.vs/
